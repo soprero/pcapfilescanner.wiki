@@ -4,8 +4,6 @@
 pcapfilescanner Frontend User manual
 ====================================
 
-Revision date: |today|
-
 
 Main Menu
 +++++++++
