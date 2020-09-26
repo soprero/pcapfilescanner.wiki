@@ -8,7 +8,7 @@ pcapfilescanner Frontend User manual
 Main Menu
 +++++++++
 
-.. image:: https://github.com/soprero/pcapfilescanner/userdoc/_static/images/frontend-mainwindow-mainmenu-disabled.png
+.. image:: [[https://raw.githubusercontent.com/soprero/pcapfilescanner/master/userdoc/_images/frontend-mainwindow-mainmenu-disabled.png]]
 
 The first step to do is to specify the capture files you want to have analyzed
 by the program.
