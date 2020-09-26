@@ -8,18 +8,18 @@ pcapfilescanner Frontend User manual
 Main Menu
 +++++++++
 
-.. image:: [[https://raw.githubusercontent.com/soprero/pcapfilescanner/master/userdoc/_images/frontend-mainwindow-mainmenu-disabled.png]]
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-mainwindow-mainmenu-disabled.png
 
 The first step to do is to specify the capture files you want to have analyzed
 by the program.
 
 Click the first button in the main menu: ``Start``.
 
-.. image:: _static/images/frontend-mainwindow-buttonstart-emph.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-mainwindow-buttonstart-emph.png
 
 The main content area will switch to ``Choose Capture Files to be analyzed``.
 
-.. image:: _static/images/frontend-selectfiles-dlg.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg.png
 
 
 Specifying Capture Files
@@ -35,7 +35,7 @@ _________________________________
 The ``Add File...`` button allows you to select a single capture file. After you selected
 a file, the file is briefly checked for being a capture file and then added to the list.
 
-.. image:: _static/images/frontend-selectfiles-dlg--addfile.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg--addfile.png
 
 
 Specify Capture Files -- File List From File
@@ -44,7 +44,7 @@ ____________________________________________
 The ``Import List From File`` button allows you to import a list of files to be analyzed from
 a text file.
 
-.. image:: _static/images/frontend-selectfiles-dlg--importlistfromfile.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg--importlistfromfile.png
 
 The text file must have each file to be analyzed on a line, with complete path.
 
@@ -57,7 +57,7 @@ _________________________________________________
 Similarly you can copy a list of files in the same format from an editor to the clipboard and
 use the ``From Clipboard`` button.
 
-.. image:: _static/images/frontend-selectfiles-dlg--fromclipboard.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg--fromclipboard.png
 
 
 Specify Capture Files -- Drag and Drop
@@ -65,7 +65,7 @@ ______________________________________
 
 You can also drag and drop files from Windows Explorer into the designated area.
 
-.. image:: _static/images/frontend-selectfiles-dlg--droparea.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg--droparea.png
 
 
 Specify Capture Files -- Removing an entry
@@ -74,7 +74,7 @@ __________________________________________
 Clicking on the button ``Remove Entry`` allows you to remove the currently selected entry
 from the list.
 
-.. image:: _static/images/frontend-selectfiles-dlg--removeentry.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg--removeentry.png
 
 
 Starting the processing
@@ -82,7 +82,7 @@ Starting the processing
 
 When you're done specifying the list of capture files to be process, click the button `Start Processing`.
 
-.. image:: _static/images/frontend-selectfiles-dlg--startparsing.png
+.. image:: https://github.com/soprero/pcapfilescanner/blob/master/userdoc/_images/frontend-selectfiles-dlg--startparsing.png
 
 You will have to confirm that the processing may take a while and then the processing starts.
 
